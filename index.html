@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>2022 上半年每月新樣 - 內衣 | 電子型錄</title>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<div class="topbar">
+  <div class="topbar-left">
+    <span class="brand">E.C.I. <em>CATALOG</em></span>
+  </div>
+  <div class="topbar-title">2022 上半年每月新樣・內衣</div>
+  <div class="topbar-right">
+    <button class="icon-btn" id="btn-grid" title="縮圖總覽">
+      <svg viewBox="0 0 24 24"><path d="M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z"/></svg>
+    </button>
+    <button class="icon-btn" id="btn-share" title="分享連結">
+      <svg viewBox="0 0 24 24"><path d="M18 8a3 3 0 1 0-2.83-4H15a3 3 0 0 0 .05 1.9L8.9 9.1a3 3 0 1 0 0 5.8l6.15 3.2A3 3 0 1 0 15.9 17l-6.15-3.2a3 3 0 0 0 0-1.6l6.15-3.2c.3.14.63.2.99 0z"/></svg>
+    </button>
+    <button class="icon-btn" id="btn-fullscreen" title="全螢幕">
+      <svg viewBox="0 0 24 24"><path d="M8 3H4v4M16 3h4v4M8 21H4v-4M16 21h4v-4"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="stage">
+  <button class="nav-arrow nav-prev" id="btn-prev" title="上一頁">
+    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+  </button>
+
+  <div class="book-wrap">
+    <div id="book"></div>
+  </div>
+
+  <button class="nav-arrow nav-next" id="btn-next" title="下一頁">
+    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+  </button>
+</div>
+
+<div class="bottombar">
+  <div class="bottombar-left">
+    <input type="range" id="page-slider" min="1" max="14" value="1">
+  </div>
+  <div class="bottombar-center">
+    <input type="number" id="page-input" min="1" max="14" value="1">
+    <span>/ <span id="page-total">14</span></span>
+  </div>
+  <div class="bottombar-right">
+    <button class="icon-btn small" id="btn-zoom-out" title="縮小">
+      <svg viewBox="0 0 24 24"><path d="M5 12h14"/></svg>
+    </button>
+    <button class="icon-btn small" id="btn-zoom-in" title="放大">
+      <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg>
+    </button>
+  </div>
+</div>
+
+<div class="grid-overlay" id="grid-overlay">
+  <div class="grid-overlay-header">
+    <span>所有頁面</span>
+    <button class="icon-btn" id="btn-grid-close">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+    </button>
+  </div>
+  <div class="grid-overlay-body" id="grid-body"></div>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script src="https://cdn.jsdelivr.net/npm/page-flip@2.0.7/dist/js/page-flip.browser.js"></script>
+<script src="assets/js/app.js?v=10"></script>
+</body>
+</html>
